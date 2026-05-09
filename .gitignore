@@ -1,0 +1,21 @@
+# Ignore large data files
+data/*.csv
+!data/.gitkeep
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore LaTeX output
+*.aux
+*.log
+*.out
+*.pdf
